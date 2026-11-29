@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.14.39-beta
+
+### Changed
+
+- **Presets share one icon.** Every preset now shows the same bookmark icon; an autostart preset adds a small orange lightning badge instead of swapping the whole icon, so the list no longer mixes two kinds of icons.
+
 ## 0.14.38-beta
 
 ### Changed
