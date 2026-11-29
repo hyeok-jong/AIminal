@@ -1,5 +1,15 @@
 # Changelog
 
+## 0.14.38-beta
+
+### Changed
+
+- **The keyboard starts in the message box.** Opening or switching to a Claude session whose Message for Claude box is open now puts the cursor in the box, so you can start writing right away. Click the terminal or press esc to type there. Sessions without Claude still start in the terminal.
+
+### Fixed
+
+- **Two sidebar buttons after hiding the sidebar.** On macOS 26 and later, the toolbar showed the Show Sidebar button twice side by side.
+
 ## 0.14.37-beta
 
 ### Fixed
