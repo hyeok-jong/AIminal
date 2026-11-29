@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.14.41-beta
+
+### Fixed
+
+- **Saving a Happy session as a preset filled in only `happy`.** The start command is now `happy claude`. Updating a preset keeps a command you already set with options, such as `happy claude --resume`, and a preset saved earlier as just `happy` is corrected to `happy claude`.
+
 ## 0.14.40-beta
 
 ### Changed
