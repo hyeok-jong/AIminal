@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.14.40-beta
+
+### Changed
+
+- **The keyboard stays in the message box after you send to Claude.** In a Claude session, ⌘↩ now leaves the cursor in Message for Claude so you can write the next message right away. Paste Only still moves to the terminal, and sessions without Claude follow the "Keep typing in the message box after sending" setting as before.
+
 ## 0.14.39-beta
 
 ### Changed
