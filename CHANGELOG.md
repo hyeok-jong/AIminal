@@ -1,5 +1,19 @@
 # Changelog
 
+## 0.14.45-beta
+
+### Added
+
+- **A reminder when an update has been waiting.** If a newer version has been out for two days and you are still on the old one, a line at the bottom of the window says how long it has been and how many versions you are behind, with **Update…** and **Later** (hides it for two days). The toolbar button and the daily notification work as before.
+
+### Fixed
+
+- **Container rows in a narrow sidebar.** The small "docker" label used to shrink to a single "d", and next to a long container name the status badge and session count were squeezed into dots. The label now disappears when it does not fit, and the badge and count keep their size.
+
+### Under the hood
+
+- The test harness now changes things inside one open window (file panel on and off, message box, split, close and merge panes) and checks that the terminal takes its place again each time.
+
 ## 0.14.44-beta
 
 ### Fixed
