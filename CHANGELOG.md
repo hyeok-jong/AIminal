@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.14.46-beta
+
+### Fixed
+
+- **File transfers no longer say "Zero KB/s".** A stalled transfer shows `0 bytes/s`, and an empty file shows `0 bytes`.
+- **The Open button on home cards is solid.** The last line of the terminal preview used to show through its label.
+- **The − and + buttons for the terminal font size are the same height** in Settings.
+- **Summary cards on the home screen line up with the rest.** On wide windows the four cards now reach the right edge, and at in-between widths they no longer wrap three and one; they go four across or two by two.
+
 ## 0.14.45-beta
 
 ### Added
