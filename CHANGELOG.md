@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.14.47-beta
+
+### Fixed
+
+- **Korean: "AIminal에서 열림" where it describes a state.** The home summary card, the sidebar heading, the session chip and the preset filter said "AIminal에서 열기", which reads as an action. Buttons and menus keep "열기".
+
 ## 0.14.46-beta
 
 ### Fixed
