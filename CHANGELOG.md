@@ -1,5 +1,30 @@
 # Changelog
 
+## 0.14.42-beta
+
+A full code audit. Nothing new to learn; several things now behave the way they should.
+
+### Fixed
+
+- **Moving a symlink onto the file it points to could destroy that file.** The file tree now refuses with "already exists", as it does for any other name clash. Renaming a file to change only its letter case still works.
+- **Ending a session while a half-typed prompt sat in Claude's input sent that text to Claude.** Exit now clears Claude's input line before typing `/exit`, so the session ends and nothing is sent. A pending permission prompt is cancelled, not accepted.
+- **A server whose `docker`, `nvidia-smi` or disk check hangs no longer looks connected with stale sessions.** When a machine stops answering for 90 seconds, AIminal restarts its watch session and shows the machine as failed if it still gets no answer.
+- **Slow file operations on a remote machine were cut off after 30 seconds.** Calculating the size of a large folder, duplicating it, deleting it or moving it to another disk now gets up to 10 minutes.
+- **Reload from disk could replace what you typed while it was loading.** If you type before the file arrives, your text is kept.
+- **Renaming a session whose tab was detached** left the tab under the old name, and Reconnect failed. The tab now follows the new name.
+- **A preset or machine page left open while it was changed elsewhere** showed a Save bar and could write the old values back.
+- **Claude Code hooks row stuck on "checking…"** when the machine could not be read. The button now says Try Again.
+- **Autostart stopped creating sessions** after one preset failed to open in an external terminal. The remaining sessions are still created.
+- **Uploading a symlink** sent a broken link. The file or folder it points to is uploaded.
+- **A folder that was expanded when you renamed or moved it** looked empty until you collapsed and reopened it.
+- **`~/.ssh/config` lines with a trailing `# comment`** produced bogus machines or blocked saving that machine. Files with Windows line endings are read correctly too.
+- **A project path containing "permission"** made the Claude Code hook report "needs confirmation" for an ordinary idle notice. Reinstall the hooks on a machine to pick this up.
+- Closing a tab during a file transfer no longer skips the "transfer still running" question when you quit. A failed update no longer reopens old tabs on a later launch. Closing a new SSH shell tab stops its connection checks. The installer waits up to a minute for the app to quit when it is asking about unsaved files.
+
+### Changed
+
+- **An unsent message is kept when you close a tab.** ⌘W only detaches from the tmux session, so the text in Message for Claude now comes back when you open that session again. It is dropped when the session ends or AIminal quits.
+
 ## 0.14.41-beta
 
 ### Fixed

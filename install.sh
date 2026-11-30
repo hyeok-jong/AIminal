@@ -81,7 +81,12 @@ trap '' HUP PIPE
 # tmux sessions keep running either way.
 if pgrep -x AIminal >/dev/null || pgrep -x Aiminal >/dev/null; then
     osascript -e "tell application id \"$BUNDLE_ID\" to quit" >/dev/null 2>&1 || true
-    for _ in $(seq 1 50); do pgrep -x AIminal >/dev/null || pgrep -x Aiminal >/dev/null || break; sleep 0.2; done
+    # Wait up to 60 s: if the app is asking about unsaved files, 10 s was not enough to answer before it was killed.
+    for i in $(seq 1 300); do
+        pgrep -x AIminal >/dev/null || pgrep -x Aiminal >/dev/null || break
+        [ "$i" = 15 ] && echo "Waiting for AIminal to quit (answer its save prompt if it shows one)…"
+        sleep 0.2
+    done
 fi
 for P in AIminal Aiminal Termoor Initia; do pkill -x "$P" 2>/dev/null || true; done
 # pkill only sends the signal; wait (up to 5 s) for the old app to actually exit before replacing its bundle
