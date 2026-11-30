@@ -1,5 +1,19 @@
 # Changelog
 
+## 0.14.43-beta
+
+The remaining small items from the audit.
+
+### Fixed
+
+- **A moment when `~/.ssh/config` could not be read** (permissions being changed, another program writing it) dropped every machine and reconnected them all. The current machines are kept until the file can be read again.
+- **Move… with a folder starting with `~`** looked for a folder literally named `~` under the current one. `~` and `~/x` now mean the home folder of that machine.
+- **Names containing a line break or tab** could be created and then never showed up in the file tree. They are refused as invalid names.
+- **The red error count in the toolbar kept growing while the Logs window was open.** Errors you can already see in the open window are not counted.
+- **The resize cursor could stay on screen** after the handle under it went away (collapsing the message box, closing a panel).
+- **A pane title containing a tab** shifted the Claude Code hook state out of place for that pane.
+- The upload question now says that folders are merged, not replaced. A machine whose session list keeps arriving cut off leaves a line in the log. The menu-bar search no longer risks clearing the main window's search.
+
 ## 0.14.42-beta
 
 A full code audit. Nothing new to learn; several things now behave the way they should.
