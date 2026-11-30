@@ -1,5 +1,15 @@
 # Changelog
 
+## 0.14.44-beta
+
+### Fixed
+
+- **AIminal could freeze when many shell commands ran at once** (for example several file operations on different machines while sessions refresh). The helpers that feed and read those commands now always get a thread of their own.
+
+### Under the hood
+
+- More automated tests: remote command wrapping under sh, bash, zsh, dash, tcsh and csh; reading, editing and deleting `~/.ssh/config` entries; update checksum checks; a broken or unreadable settings file; cut-off session lists; ⌘1–⌘9 and next/previous tab; version comparison. The Claude Code hook test now runs on every build against its own throwaway tmux server.
+
 ## 0.14.43-beta
 
 The remaining small items from the audit.
