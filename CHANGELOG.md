@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.14.48-beta
+
+### Fixed
+
+- **No "Done" while Claude is waiting on a background command.** When Claude Code leaves a long command running in the background and says it will continue once it finishes, the session stays "Working" (the footer shows "1 shell") instead of flipping to "Done" and sending a completion notification too early.
+
 ## 0.14.47-beta
 
 ### Fixed
