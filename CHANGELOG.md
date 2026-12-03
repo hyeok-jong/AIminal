@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.14.49-beta
+
+### Added
+
+- **Stop Retrying for a machine that keeps reconnecting.** A machine that failed to connect, or dropped off and keeps trying to come back, retries every 30 seconds. Its page, home card and right-click menu now have **Stop Retrying**, which stops that until you click **Connect**. The machine page also says when it is retrying in the background.
+- **Cancel on the machine page.** A connection that hangs can be cancelled from the machine page and the right-click menu too, not only from the home card.
+
 ## 0.14.48-beta
 
 ### Fixed
