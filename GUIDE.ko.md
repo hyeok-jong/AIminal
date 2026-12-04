@@ -28,6 +28,11 @@ AIminal은 tmux 세션의 "홈"입니다. 이 Mac, SSH로 접속하는 서버, �
 
 필요한 것: macOS 15 이상, [tmux](https://github.com/tmux/tmux) (`brew install tmux`).
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="screenshots/ko/welcome-dark.png">
+  <img src="screenshots/ko/welcome.png" alt="처음 실행할 때의 환영 화면">
+</picture>
+
 ```sh
 curl -fsSL https://raw.githubusercontent.com/hyeok-jong/AIminal/beta/install.sh | bash
 ```
@@ -69,6 +74,11 @@ AIminal은 모든 것을 나무 구조로 보여줍니다.
 
 홈은 시작 화면입니다. 위쪽 네 칸에 tmux 세션·창 수, AIminal에서 연 세션, Claude 세션(작업 중·완료·한도 도달), 백그라운드 세션 수가 나옵니다.
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="screenshots/ko/home-dark.png">
+  <img src="screenshots/ko/home.png" alt="홈: 머신·컨테이너·세션 카드, 실시간 미리보기와 Claude 배지">
+</picture>
+
 아래에는 머신과 tmux가 도는 컨테이너마다 **세션 카드**가 묶여 나옵니다. 카드에는 다음이 보입니다:
 
 - 세션 이름과 폴더, 어디서 열려 있는지
@@ -82,6 +92,16 @@ AIminal은 모든 것을 나무 구조로 보여줍니다.
 ## 시계와 머신 상태
 
 툴바 왼쪽의 AIminal 이름 옆에 시각(초까지)과 날짜, 이 Mac의 **CPU**·**MEM**·**DISK** 사용률이 보입니다(디스크는 홈 폴더가 있는 볼륨, 마우스를 올리면 남은 양). 원격 머신의 **부하**(코어당)·메모리·디스크(`$HOME`이 있는 곳)·**GPU**마다의 사용률과 온도(`nvidia-smi`)는 그 머신 화면에 GPU별 사용률·메모리 막대와 함께 나옵니다. 70%에서 주황, 90%에서 빨강으로 바뀝니다.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="screenshots/ko/stats-dark.png">
+  <img src="screenshots/ko/stats.png" alt="툴바 상태 띠: 시각·날짜, 이 Mac의 CPU·메모리·디스크">
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="screenshots/ko/machine-dark.png">
+  <img src="screenshots/ko/machine.png" alt="GPU 서버 화면: 부하·메모리·디스크와 GPU별 상태">
+</picture>
 
 원격 수치는 AIminal이 몇 초마다 이미 받는 tmux 스냅샷에 실려 오므로 로그인이 늘지 않습니다. 이 Mac의 GPU·온도는 macOS가 앱에 공개된 값을 주지 않아 보여주지 않습니다. 설정 → 일반에서 끌 수 있습니다.
 
@@ -114,6 +134,11 @@ AIminal에서 열기       탭으로 연 세션 (머신 아래에도 그대로 �
 
 ## 세션에서 작업하기
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="screenshots/ko/session-dark.png">
+  <img src="screenshots/ko/session.png" alt="세션을 연 화면: 탭, 파일 트리, 터미널, Claude에게 보낼 글 상자">
+</picture>
+
 세션을 고르면 AIminal 터미널로 열립니다. 위쪽에 머신(또는 컨테이너), 폴더, 창 수와 함께
 
 - **터미널 / 개요**: 개요는 모든 창의 실시간 미리보기입니다. 창 이름 변경(이름 더블클릭), 새 창, 창 닫기를 할 수 있습니다.
@@ -132,6 +157,11 @@ tmux 안에서 분리(Ctrl-b d)하면 탭이 사라지지 않고 **다시 연결
 
 VS Code 탐색기처럼 터미널 왼쪽에 폴더 트리가 있습니다. 기본으로 켜져 있고, **⇧⌘E**(또는 세션 위쪽의 **파일** 버튼)로 숨기고 보일 수 있습니다. 이 Mac, SSH 머신, docker 컨테이너 모두 똑같이 됩니다.
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="screenshots/ko/files-dark.png">
+  <img src="screenshots/ko/files.png" alt="터미널 옆 파일 트리와 렌더링된 README">
+</picture>
+
 - **세션의 현재 폴더를 따라갑니다**: 터미널에서 `cd` 하면 몇 초 뒤 트리도 그 폴더로 옮겨 갑니다. 창이 컨테이너 안(`docker exec`)이면 컨테이너의 홈을 보여줍니다.
 - **폴더를 클릭**하면 펼칩니다. 파일을 클릭하면 선택만 됩니다. 클릭한 뒤에는 키보드로도 다닙니다: **↑ ↓** 이동, **→** 폴더 펼치기(펼쳐져 있으면 안으로), **←** 접기(접혀 있으면 부모로), **↩** 더블클릭처럼 열기.
 - **오른쪽 클릭 → 경로 넣기**: 그 파일 경로를 터미널에 입력합니다(Enter는 누르지 않음). Claude가 돌고 있으면 **@멘션으로 넣기**로 `@경로`를 넣어 Claude가 그 파일을 읽습니다.
@@ -149,6 +179,11 @@ VS Code 탐색기처럼 터미널 왼쪽에 폴더 트리가 있습니다. 기�
 
 파일 트리에서 텍스트 파일을 더블클릭하면 터미널 옆 칸의 탭으로 열립니다. 잠깐 고칠 때 vim을 켤 필요가 없습니다.
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="screenshots/ko/editor-dark.png">
+  <img src="screenshots/ko/editor.png" alt="터미널 옆에서 구문 색과 함께 스크립트 편집">
+</picture>
+
 - **Markdown**(`.md`)은 렌더링된 미리보기(표, 체크리스트, 코드 블록)로 열리고, **편집**으로 바꿔 고칩니다. **HTML**도 미리보기가 있습니다. 미리보기는 파일을 읽기만 합니다: 스크립트를 실행하지 않고, 원격 그림 등 인터넷의 내용을 불러오지 않습니다. 나머지(`.sh`, `.py`, `.json`, `.yaml`, `.toml`, `Dockerfile`, 점으로 시작하는 설정 파일 …)는 바로 편집기로 열립니다.
 - **⌘S**로 원래 있던 곳에 저장합니다: 이 Mac, SSH 머신, 컨테이너. 주황 점은 저장 안 된 변경이 있다는 뜻입니다.
 - 연 뒤에 파일이 바뀌었으면(서버의 다른 사람이나 Claude가 고침) 덮어쓰기 전에 묻습니다.
@@ -159,6 +194,11 @@ VS Code 탐색기처럼 터미널 왼쪽에 폴더 트리가 있습니다. 기�
 
 긴 프롬프트를 터미널에 바로 치기는 불편합니다. Enter가 바로 제출되고 줄바꿈 방법도 도구마다 다릅니다. 모든 터미널 아래에(나란히 보기의 각 칸에도) **Claude에게 보낼 글** 버튼이 늘 있습니다(Claude가 없는 곳에서는 **여러 줄 입력**). 누르거나 **⇧⌘M**을 치면 글상자가 펼쳐지니 거기에 쓰세요. 여러 문단, 마크다운, 코드 블록 모두 됩니다. 새 탭은 글상자가 펼쳐진 채로 시작합니다(설정 → 일반에서 끌 수 있음). ✕나 ⇧⌘M으로 다시 접으면 그 탭은 접힌 채로 남습니다. 칸마다 글상자와 초안이 따로 있고, ⇧⌘M과 ⌘↩는 마지막으로 클릭하거나 입력한 칸에 적용됩니다. 보내지 않은 초안이 있으면 버튼 옆에 첫 줄이 보입니다.
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="screenshots/ko/compose-dark.png">
+  <img src="screenshots/ko/compose.png" alt="Claude에게 보낼 글 상자에 쓴 여러 줄 마크다운">
+</picture>
+
 - **보내기 ⌘↩**는 글 전체를 한 덩어리로 터미널에 붙여넣고 Enter를 눌러, Claude Code(또는 셸)가 메시지 하나로 받습니다. **붙여넣기만**은 Enter 없이 붙여넣으므로 터미널에서 이어서 고칠 수 있습니다. 글상자가 펼쳐진 Claude 세션을 열거나 그 탭으로 옮기면 키보드가 글상자에서 시작합니다. 터미널에 바로 치려면 터미널을 클릭하거나 **esc**를 누르세요(esc는 보내지 않습니다). Claude 세션에서 ⌘↩로 보내면 키보드가 글상자에 남아 바로 다음 메시지를 쓸 수 있습니다. 다른 곳에서는 키보드가 터미널로 가서 결과를 볼 수 있는데, 설정 → 일반의 **보낸 뒤에도 글상자에서 계속 쓰기**를 켜면 그곳에서도 글상자에 남습니다. 붙여넣기만은 늘 터미널로 갑니다.
 - **미리보기**는 마크다운을 렌더링해 보여 줍니다. 보내는 것은 늘 원문입니다. 글상자는 탭마다 초안을 따로 기억하고, 위쪽 가장자리를 끌어 높이를 바꿀 수 있습니다. 탭을 닫아도(⌘W) tmux 세션이 살아 있는 동안은 초안이 남아, 그 세션을 다시 열면 그대로 나옵니다. 세션이 끝나거나 AIminal을 끄면 지워집니다.
 - 이 Mac·SSH·컨테이너 안의 tmux 세션(tmux 붙여넣기 버퍼를 거침)과 tmux 없는 터미널 탭 모두에서 됩니다.
@@ -166,6 +206,11 @@ VS Code 탐색기처럼 터미널 왼쪽에 폴더 트리가 있습니다. 기�
 ## 나란히 보기
 
 여러 개를 한 번에 보세요. 터미널 영역은 **칸으로 나뉘고, 칸마다 맨 위에 자기 탭 줄**이 있습니다(VS Code의 편집기 그룹처럼). 칸은 자기 탭 가운데 하나를 보여 주고, 탭은 터미널이거나 파일입니다.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="screenshots/ko/split-dark.png">
+  <img src="screenshots/ko/split.png" alt="다른 머신의 두 세션을 나란히">
+</picture>
 
 - **⌘D**: 지금 터미널 옆 칸에 같은 머신·폴더의 새 터미널을 엽니다(**⇧⌘D**는 아래 칸에).
 - **탭을 끌어** 다른 칸의 탭 줄에 놓으면 그 칸으로 옮겨 가고(끄는 동안 다른 칸의 탭 줄에 *여기 놓으면 이 칸으로*가 뜨고, 들어갈 자리에 선이 보입니다), 가장자리에 표시되는 곳에 놓으면 새 칸이 됩니다. 같은 탭 줄 안에서 끌면 순서가 바뀝니다. 칸이 여럿이어도 세션의 한 줄 머리줄에 Claude 모델과 계정이 보입니다. 탭을 오른쪽 클릭하면 **새 칸으로 옮기기** / **칸 N으로 옮기기**가 있습니다.
@@ -175,6 +220,13 @@ VS Code 탐색기처럼 터미널 왼쪽에 폴더 트리가 있습니다. 기�
 - 칸(또는 그 칸의 탭)을 클릭하거나 ⌥⌘← / ⌥⌘→를 누르면 그 칸이 활성 칸이 됩니다: 탭에 테두리가 생기고, 키보드가 그 칸의 터미널이나 편집기로 가며, 사이드바·파일 트리·⌘W·⇧⌘M이 그 칸을 따라갑니다. ⌘↩는 그 글상자나 터미널에서 칠 때만 보내므로 파일 편집기에서는 보내지 않습니다. 홈·머신·프리셋 화면은 전체 영역을 쓰고 배치는 그대로 남습니다.
 
 ## 세션 만들기와 프리셋
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="screenshots/ko/new-session-dark.png">
+  <img src="screenshots/ko/new-session.png" alt="새 세션 창: 머신·컨테이너, 이름, 폴더 고르기">
+</picture>
+
+<img src="screenshots/ko/presets-dark.png" alt="세션을 프리셋으로 저장">
 
 **새 tmux 세션**(⌘N, 또는 홈의 ⊕ 카드)에서 고르는 것:
 
@@ -220,6 +272,8 @@ VS Code 탐색기처럼 터미널 왼쪽에 폴더 트리가 있습니다. 기�
 
 AIminal은 어느 tmux 창이든 Claude Code를 알아봅니다. 이 Mac, SSH 서버, 컨테이너 안 모두요.
 
+<img src="screenshots/ko/claude.gif" alt="Claude가 작업 중 → 확인 필요 → 완료로 바뀌는 모습">
+
 - **작업 중 / 완료.** Claude는 일하는 동안 입력줄 위에 진행 줄을 띄웁니다. AIminal은 몇 초마다 pane 아래쪽을 읽어 판단합니다. (tmux 안에서는 Claude가 창 제목을 고정해서 제목만으로는 알 수 없습니다.)
 - **Claude Code 훅 (선택, 더 정확함).** 머신 화면의 *Claude Code 훅* 옆 **설치…**(컨테이너는 그 줄의 **Claude 훅 넣기…**)를 누르면, 먼저 물어본 뒤 그 머신의 `~/.claude/settings.json`에 훅 몇 개와 상태 줄 하나를 더합니다. 그러면 Claude Code가 일을 시작할 때·끝낼 때·**도구 실행 허락을 기다릴 때**를 직접 알려 줘서 화면 읽기에 기대지 않고, 허락을 기다리는 세션은 **Claude · 확인 필요**로 보이고 따로 알림이 옵니다. 훅은 Claude가 도는 tmux 칸에 표시를 남기고, 상태 줄은 그 기기의 `~/.claude/aiminal-usage`에 사용량 숫자도 적습니다. 어디에도 아무것도 보내지 않습니다. 원래 파일은 `settings.json.aiminal-backup`으로 보관되고, **제거…**는 AIminal의 훅만 뺍니다. 이미 떠 있는 Claude Code는 다시 시작해야 적용됩니다. tmux 밖(그냥 `docker exec` 셸)에서는 위의 화면 읽기를 그대로 씁니다.
 - **사용량 막대.** 훅을 넣으면 칸 머리줄에 Claude의 **5시간**·**주간** 한도를 얼마나 썼는지 막대와 퍼센트로 보입니다(70% 미만 초록, 70%부터 주황, 90%부터 빨강). 마우스를 올리면 리셋 시각이 나옵니다. 그 칸의 Claude가 로그인한 계정의 숫자라서 계정을 바꿔도 맞고, 원격 머신과 컨테이너에서도 됩니다. 숫자는 상태와 같은 tmux 칸 표시로 오고, AIminal이 넣는 상태 줄은 Claude 화면에 아무 글자도 띄우지 않습니다. 이미 쓰는 Claude Code 상태 줄이 있으면 건드리지 않고 막대만 건너뜁니다. 구독 계정에서만 나옵니다(API 키에는 한도가 없음). 칸이 좁으면 "5h 78%"로 줄었다가 사라집니다.
@@ -239,6 +293,11 @@ AIminal은 어느 tmux 창이든 Claude Code를 알아봅니다. 이 Mac, SSH �
 
 **머신** 섹션에는 이 Mac과 `~/.ssh/config`의 호스트가 나옵니다.
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="screenshots/ko/ssh-host-dark.png">
+  <img src="screenshots/ko/ssh-host.png" alt="원격 머신 화면: 세션, 컨테이너, ssh 설정">
+</picture>
+
 **연결.** 머신을 고르고 **연결**을 누릅니다. SSH 키가 있으면 백그라운드에서 연결됩니다. 비밀번호(또는 호스트 키 확인)가 필요하면 터미널 탭이 열려 한 번만 입력하면 되고, 연결된 동안 그 로그인을 다시 씁니다. 서버에 닿지 않으면 SSH 오류와 함께 할 일을 알려 주고(주소를 못 찾음: VPN·Tailscale 꺼짐? / 응답 없음 / 연결 거부 / 호스트 키 바뀜 / 키 거부) **다시 시도** 버튼이 나옵니다. 실패한 머신은 30초마다 다시 시도하고, 머신 화면·홈 카드·우클릭 메뉴의 **재시도 멈춤**을 누르면 **연결**을 누를 때까지 멈춥니다. 홈 카드에도 같은 이유가 보이고, 연결이 멈추면 카드나 머신 화면에서 **취소**할 수 있습니다.
 
 **저절로 다시 연결.** Wi-Fi가 끊기거나 Mac이 잠들면, 연결돼 있던 머신은 SSH 키로 30초마다, 그리고 Mac이 깨어나자마자 다시 붙어 봅니다. 머신 화면에 그렇게 표시되고, 비밀번호 창은 저절로 띄우지 않으며, **재시도 멈춤**을 누르면 다시 시도하지 않습니다.
@@ -254,6 +313,11 @@ AIminal은 어느 tmux 창이든 Claude Code를 알아봅니다. 이 Mac, SSH �
 ## docker 컨테이너
 
 자주 쓰는 두 방식을 모두 지원합니다.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="screenshots/ko/containers-dark.png">
+  <img src="screenshots/ko/containers.png" alt="홈에서 머신 아래에 들어간 컨테이너">
+</picture>
 
 **1. tmux는 머신에, 작업은 컨테이너 안에서.** 서버의 tmux 세션에서 `docker exec`로 컨테이너에 들어가는 방식입니다. 새 세션이나 프리셋에 **컨테이너**를 지정하면 AIminal이
 
@@ -275,6 +339,16 @@ docker exec -it -w <폴더> <컨테이너> bash -lc '<명령>; exec bash -l'
 ## 키보드
 
 **⌘**를 0.5초 누르고 있으면 모든 단축키가 나오고, 탭에도 번호가 표시됩니다.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="screenshots/ko/hints-dark.png">
+  <img src="screenshots/ko/hints.png" alt="⌘를 누르면 단축키가 전부 보임">
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="screenshots/ko/palette-dark.png">
+  <img src="screenshots/ko/palette.png" alt="⌘K 명령 팔레트">
+</picture>
 
 | 키 | 동작 |
 |---|---|
@@ -307,6 +381,11 @@ docker exec -it -w <폴더> <컨테이너> bash -lc '<명령>; exec bash -l'
 ## 설정
 
 ⌘,로 엽니다.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="screenshots/ko/settings-dark.png">
+  <img src="screenshots/ko/settings.png" alt="설정의 일반 탭">
+</picture>
 
 - **일반**: 언어(English, 한국어), **화면 크기**(85–150%, ⌃⌘= / ⌃⌘-로도), Dock 아이콘, 툴바의 시계·상태 표시 / **터미널** 묶음(세션을 누르면 열 곳, 터미널 글꼴 크기, 새 탭에서 글상자 펼쳐 두기, 보낸 뒤에도 글상자에서 계속 쓰기, **스니펫 편집…**) / 알림(macOS가 막고 있으면 경고) / 업데이트 / 시작(로그인 시 실행, 자동 시작 프리셋).
 - **외부 터미널**: 기본 외부 터미널(iTerm2, Terminal, cmux, Ghostty, WezTerm, kitty, Alacritty)과 옵션. cmux는 cmux 설정 → Automation에서 소켓 접근을 `password`로 바꾸고 같은 비밀번호를 여기에 넣어야 합니다.

@@ -80,6 +80,24 @@ Download a checkpoint or a whole folder from a container with a progress bar, dr
 
 <img src="screenshots/transfer.gif" alt="A 1.84 GB checkpoint downloading from a container with a progress bar while a dataset uploads, then RESULTS.md rendered beside the terminal">
 
+### See Claude's state at a glance
+Every Claude Code session shows whether it is **Working**, **Needs you** (waiting for your permission) or **Done**, on its tab, card and sidebar row, with the model it runs. You get a notification when it finishes or needs you, and the pane header shows your 5-hour and weekly usage.
+
+<img src="screenshots/claude.gif" alt="Claude works in the api-server session, stops to ask permission for a Bash command and the tab turns red with Needs you, then finishes and the tab shows Done">
+
+### Docker containers, too
+Containers on each machine are listed under it, with the tmux sessions running inside. Open one, start a new session in it, or install Claude hooks there.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="screenshots/containers-dark.png">
+  <img src="screenshots/containers.png" alt="Home with a GPU server and its containers nested underneath, each with its tmux session cards">
+</picture>
+
+### Save your sessions as presets
+One click saves the sessions you have open as presets, so the whole set starts again with one click (or by itself when AIminal opens). Presets live in a folder you choose, like iCloud Drive, so every Mac gets them.
+
+<img src="screenshots/presets-dark.png" alt="Save sessions as presets: a list of open sessions on this Mac, a server and a container, each with a checkbox">
+
 <table>
 <tr>
 <td><picture>
@@ -94,6 +112,20 @@ Download a checkpoint or a whole folder from a container with a progress bar, dr
 <tr>
 <td align="center">Machines from your <code>~/.ssh/config</code></td>
 <td align="center">⌘K to jump anywhere</td>
+</tr>
+<tr>
+<td><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="screenshots/hints-dark.png">
+  <img src="screenshots/hints.png" alt="Holding ⌘ shows the shortcut on every button, tab and session">
+</picture></td>
+<td><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="screenshots/menubar-dark.png">
+  <img src="screenshots/menubar.png" alt="Menu bar popover: sessions on every machine with Claude badges">
+</picture></td>
+</tr>
+<tr>
+<td align="center">Hold ⌘ to see every shortcut</td>
+<td align="center">Everything from the menu bar too</td>
 </tr>
 </table>
 

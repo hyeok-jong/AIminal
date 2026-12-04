@@ -28,6 +28,11 @@ AIminal is a home for your tmux sessions: on this Mac, on your servers over SSH,
 
 Requirements: macOS 15 or later, and [tmux](https://github.com/tmux/tmux) (`brew install tmux`).
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="screenshots/welcome-dark.png">
+  <img src="screenshots/welcome.png" alt="Welcome screen on first launch">
+</picture>
+
 ```sh
 curl -fsSL https://raw.githubusercontent.com/hyeok-jong/AIminal/beta/install.sh | bash
 ```
@@ -69,6 +74,11 @@ Each session has a colored dot that tells you where it is open:
 
 Home is the start screen. At the top, four tiles count your tmux sessions and windows, sessions open in AIminal, Claude sessions (working, done, or at the usage limit), and background sessions.
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="screenshots/home-dark.png">
+  <img src="screenshots/home.png" alt="Home: machines, containers and session cards with live previews and Claude badges">
+</picture>
+
 Below, every machine and every container with tmux gets its own section of **session cards**. A card shows:
 
 - the session name and folder, and where it is open
@@ -82,6 +92,16 @@ Click a heading to collapse it (**Expand All** / **Collapse All** are at the top
 ## Clock and machine stats
 
 The left of the toolbar, next to the AIminal name, shows the time (to the second) and date, and this Mac's **CPU**, **MEM** and **DISK** in use (disk = the volume with your home folder; hover for free space). Each remote machine's page shows that machine's **load** per core, memory, disk (where `$HOME` lives) and every **GPU** (utilization and temperature, from `nvidia-smi`), with a bar per GPU for utilization and memory. Chips turn orange at 70% and red at 90%.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="screenshots/stats-dark.png">
+  <img src="screenshots/stats.png" alt="Toolbar strip: clock, date, CPU, memory and disk of this Mac">
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="screenshots/machine-dark.png">
+  <img src="screenshots/machine.png" alt="A GPU server page: load, memory, disk and each GPU">
+</picture>
 
 Remote numbers ride along with the tmux snapshot AIminal already receives every few seconds, so they cost no extra logins. This Mac shows no GPU or temperature because macOS gives apps no public reading for them. Turn the strip off in Settings → General.
 
@@ -114,6 +134,11 @@ PRESETS
 
 ## Working in a session
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="screenshots/session-dark.png">
+  <img src="screenshots/session.png" alt="A session open: tabs, file tree, terminal and the Message for Claude box">
+</picture>
+
 Selecting a session opens it in AIminal's terminal. The header shows its machine (or container), folder and windows, plus:
 
 - **Terminal / Overview**: Overview shows a live preview of every window, where you can rename, add or close windows (double-click a name to rename).
@@ -132,6 +157,11 @@ If you detach from inside tmux (Ctrl-b d), the tab shows **Reconnect** instead o
 
 A folder tree sits to the left of the terminal, like VS Code's Explorer. It is on by default; **⇧⌘E** (or the **Files** button in the session header) hides and shows it. It works the same on this Mac, SSH machines and docker containers.
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="screenshots/files-dark.png">
+  <img src="screenshots/files.png" alt="File tree beside the terminal with a rendered README">
+</picture>
+
 - It **follows the session's current folder**: `cd` in the terminal and the tree moves there a few seconds later. If a window is inside a container (`docker exec`), the tree shows the container's home.
 - **Click a folder** to expand it. Clicking a file only selects it. After a click the tree takes the keyboard: **↑ ↓** move, **→** expands (or steps into) a folder, **←** collapses it (or goes to the parent), **↩** opens like a double-click.
 - **Right-click → Insert Path** types the file's path into the terminal, without pressing Enter. When Claude is running it's **Insert as @mention**, which types `@path` so Claude picks up the file.
@@ -149,6 +179,11 @@ Nothing has to be installed on the server beyond `tar` (which every system has):
 
 Double-click a text file in the file tree and it opens as a tab in the pane beside the terminal, so you don't need vim for a quick change.
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="screenshots/editor-dark.png">
+  <img src="screenshots/editor.png" alt="Editing a script next to the terminal with syntax colors">
+</picture>
+
 - **Markdown** (`.md`) opens as a rendered preview (tables, task lists, code blocks); switch to **Edit** to change it. **HTML** has a preview too. Previews only read the file: they don't run scripts and don't load remote images or other content from the internet. Everything else (`.sh`, `.py`, `.json`, `.yaml`, `.toml`, `Dockerfile`, dotfiles, …) opens straight in the editor.
 - **⌘S** saves back to where the file lives: this Mac, an SSH machine or a container. An orange dot means unsaved changes.
 - If the file changed since you opened it (another person on the server, or Claude), AIminal asks before overwriting.
@@ -159,6 +194,11 @@ Double-click a text file in the file tree and it opens as a tab in the pane besi
 
 Typing a long prompt straight into a terminal is awkward: Enter submits, and every tool has its own trick for a line break. Under every terminal, including each pane of a split view, there is a **Message for Claude** button (just **Multi-line input** when Claude isn't running there). Click it, or press **⇧⌘M**, and a text box unfolds; write there instead: several paragraphs, Markdown, code blocks, anything. New tabs start with the box open (turn that off in Settings → General); fold it with ✕ or ⇧⌘M and that tab stays folded. Each pane has its own box and draft, and ⇧⌘M and ⌘↩ act on the pane you last clicked or typed in; the button shows the first line of an unsent draft.
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="screenshots/compose-dark.png">
+  <img src="screenshots/compose.png" alt="A multi-line Markdown message in the Message for Claude box">
+</picture>
+
 - **Send ⌘↩** pastes the whole text into the terminal as one block and then presses Enter, so Claude Code (or your shell) receives it as a single message. **Paste Only** pastes without Enter, so you can keep editing in the terminal. When you open or switch to a Claude session whose box is open, the keyboard starts in the box; click the terminal or press **esc** to type there instead (esc doesn't send). After ⌘↩ in a Claude session the keyboard stays in the box, ready for the next message. Elsewhere it goes to the terminal so you can watch; turn on **Keep typing in the message box after sending** in Settings → General to stay in the box there too. Paste Only always leaves you in the terminal.
 - **Preview** renders the Markdown; what is sent is always the raw text. The box keeps its own draft per tab, and you can drag its top edge to resize it. Closing a tab (⌘W) keeps the draft as long as the tmux session is alive: open the session again and the text is back. It is dropped when the session ends or you quit AIminal.
 - Works in tmux sessions on this Mac, over SSH and inside containers (the text goes through tmux's paste buffer), and in plain terminal tabs.
@@ -166,6 +206,11 @@ Typing a long prompt straight into a terminal is awkward: Enter submits, and eve
 ## Side by side
 
 Watch more than one thing at once. The terminal area splits into **panes, each with its own tab bar** (like editor groups in VS Code). A pane shows one of its tabs; tabs are terminals or files.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="screenshots/split-dark.png">
+  <img src="screenshots/split.png" alt="Two sessions from different machines side by side">
+</picture>
 
 - **⌘D** opens a new terminal in a pane beside the current one, in the same machine and folder (**⇧⌘D** below it).
 - **Drag a tab** to another pane's tab bar to move it there (while you drag, the other panes' tab bars light up with *Drop to move to this pane*, and a line shows where it will land), or to the highlighted area at the edge to give it a pane of its own. Dragging within a tab bar reorders. With several panes, each session's one-line header still shows Claude's model and account. Right-click a tab for **Move to a New Pane** / **Move to Pane N**.
@@ -175,6 +220,13 @@ Watch more than one thing at once. The terminal area splits into **panes, each w
 - Click a pane (or one of its tabs, or press ⌥⌘← / ⌥⌘→) to make it the active one: its tab is outlined, the keyboard goes to its terminal or editor, and the sidebar, the file tree, ⌘W and ⇧⌘M follow it. ⌘↩ sends a message box only while you're typing in that box or its terminal, so it never fires from a file editor. Home, machine and preset pages take the whole area and leave the layout as it is.
 
 ## Starting sessions and presets
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="screenshots/new-session-dark.png">
+  <img src="screenshots/new-session.png" alt="New Session sheet: pick the machine or container, name and folder">
+</picture>
+
+<img src="screenshots/presets-dark.png" alt="Save sessions as presets">
 
 **New tmux session** (⌘N, or the ⊕ card on Home) asks for:
 
@@ -220,6 +272,8 @@ If a remote session's machine drops, its pane says **Lost connection** and offer
 
 AIminal notices Claude Code in any tmux window: on this Mac, over SSH, and inside containers.
 
+<img src="screenshots/claude.gif" alt="Claude goes from Working to Needs you to Done">
+
 - **Working or done.** While Claude works, it shows a progress line above the prompt; AIminal reads the bottom of the pane every few seconds. (Inside tmux, Claude keeps its window title fixed, so the title alone can't tell.)
 - **Claude Code hooks (optional, more accurate).** On a machine page, **Install…** next to *Claude Code hooks* (for a container: **Add Claude hooks…** on its row) adds a few hooks and a status line to that machine's `~/.claude/settings.json`, after asking. Claude Code then tells AIminal itself when it starts working, finishes, or **waits for your permission** to run a tool, so AIminal no longer depends on reading the screen, and a session waiting for you shows **Claude · Needs you** with its own notification. The hooks only mark the tmux pane Claude runs in, and the status line also writes the usage numbers to `~/.claude/aiminal-usage` on that machine (nothing is sent anywhere); the original file is kept as `settings.json.aiminal-backup`, and **Remove…** takes out only AIminal's hooks. Restart running Claude Code sessions to pick them up. Outside tmux (a plain `docker exec` shell) the screen reading above is still used.
 - **Usage bar.** With the hooks installed, each pane header shows how much of your **5-hour** and **weekly** Claude limit is used, as a bar with the percentage (green below 70%, orange from 70%, red from 90%). Hover it for the reset times. It belongs to the account that pane's Claude is signed in with, so it stays right when you switch accounts, and it works on remote machines and in containers. The numbers come from the same pane marker as the status, and the status line AIminal adds shows nothing inside Claude. If you already use your own Claude Code status line, AIminal leaves it alone and skips the bar. Subscription accounts only; with an API key there are no limits to show. Narrow panes shrink it to "5h 78%", then hide it.
@@ -239,6 +293,11 @@ The **Alerts** button at the top right turns the notification, its sound and the
 
 The **Machines** section lists this Mac and the hosts in your `~/.ssh/config`.
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="screenshots/ssh-host-dark.png">
+  <img src="screenshots/ssh-host.png" alt="A remote machine page with its sessions, containers and ssh config">
+</picture>
+
 **Connecting.** Click a machine and **Connect**. With an SSH key, it connects in the background. If the server wants a password (or a host key confirmation), a terminal tab opens so you can type it once; AIminal reuses that login while you stay connected. If the server can't be reached, AIminal shows the SSH error with a hint (address not found: VPN or Tailscale off? no answer, connection refused, host key changed, key not accepted) and a **Try Again** button. A machine that failed keeps trying every 30 seconds; **Stop Retrying** on its page, its home card or its right-click menu stops that until you click **Connect**. Home cards show the same reason; **Cancel** (on the card and the machine page) stops a connection that hangs.
 
 **Reconnecting by itself.** When Wi-Fi drops or the Mac sleeps, a machine that was connected tries again every 30 seconds with your SSH key, and right after the Mac wakes. Its page says so, and it never opens a password prompt by itself; **Stop Retrying** stops the retries.
@@ -254,6 +313,11 @@ The **Machines** section lists this Mac and the hosts in your `~/.ssh/config`.
 ## Docker containers
 
 AIminal supports both common ways of working in containers.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="screenshots/containers-dark.png">
+  <img src="screenshots/containers.png" alt="Containers nested under their machine on Home">
+</picture>
 
 **1. tmux on the machine, work inside the container.** Keep tmux on the server and `docker exec` into a container from a tmux session. Give a new session or preset a **Container**, and AIminal runs
 
@@ -275,6 +339,16 @@ Your account needs permission to run `docker` on that machine. With it, AIminal 
 ## Keyboard
 
 Hold **⌘** for half a second to see all shortcuts; the tabs show their numbers too.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="screenshots/hints-dark.png">
+  <img src="screenshots/hints.png" alt="Holding ⌘ shows every shortcut">
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="screenshots/palette-dark.png">
+  <img src="screenshots/palette.png" alt="⌘K command palette">
+</picture>
 
 | Keys | Action |
 |---|---|
@@ -307,6 +381,11 @@ The **Session** and **Machine** menus act on what you selected in the sidebar, w
 ## Settings
 
 Open with ⌘,.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="screenshots/settings-dark.png">
+  <img src="screenshots/settings.png" alt="Settings, General tab">
+</picture>
 
 - **General**: language (English, 한국어), **Interface size** (85–150%, also ⌃⌘= / ⌃⌘-), Dock icon and the clock and stats in the toolbar; a **Terminal** group (where clicking a session opens it, terminal font size, opening the message box in new tabs, keeping the keyboard in the message box after sending, **Edit Snippets…**); notifications (with a warning when macOS blocks them); updates; and startup (launch at login, autostart presets).
 - **External Terminals**: your default external terminal (iTerm2, Terminal, cmux, Ghostty, WezTerm, kitty, Alacritty) and its options. For cmux, set its socket access to `password` in cmux Settings → Automation and enter the same password here.

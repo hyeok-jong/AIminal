@@ -14,11 +14,11 @@
 </picture>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="screenshots/files-dark.png">
-  <img src="screenshots/files.png" alt="AIminal: 사이드바에 이 Mac·GPU 서버·docker 컨테이너의 세션, 파일 트리, 터미널에서 작업 중인 Claude Code, 옆에 렌더링된 README">
+  <source media="(prefers-color-scheme: dark)" srcset="screenshots/ko/files-dark.png">
+  <img src="screenshots/ko/files.png" alt="AIminal: 사이드바에 이 Mac·GPU 서버·docker 컨테이너의 세션, 파일 트리, 터미널에서 작업 중인 Claude Code, 옆에 렌더링된 README">
 </picture>
 
-<img src="screenshots/tour.gif" alt="25초 둘러보기: 모든 세션이 모인 홈, Claude 완료 알림, 파일 트리, 마크다운 메시지를 써서 Claude에게 보내기, 두 머신 나란히 보기, deploy.sh 편집, 컨테이너에서 진행 막대와 함께 받기, 실시간 GPU 상태, ⌘K 팔레트">
+<img src="screenshots/ko/tour.gif" alt="25초 둘러보기: 모든 세션이 모인 홈, Claude 완료 알림, 파일 트리, 마크다운 메시지를 써서 Claude에게 보내기, 두 머신 나란히 보기, deploy.sh 편집, 컨테이너에서 진행 막대와 함께 받기, 실시간 GPU 상태, ⌘K 팔레트">
 
 ## 핵심 기능
 
@@ -43,57 +43,89 @@
 ### 모든 세션, 하나의 홈
 내 Mac, 서버, 그 안의 컨테이너에 있는 모든 tmux 세션을 실시간 카드로. 각각의 Claude 상태와, 끝난 세션에는 🔔.
 
-<img src="screenshots/home.gif" alt="홈: 모든 tmux 세션이 실시간 미리보기 카드로, Claude가 끝나면 카드에 종과 완료 칩">
+<img src="screenshots/ko/home.gif" alt="홈: 모든 tmux 세션이 실시간 미리보기 카드로, Claude가 끝나면 카드에 종과 완료 칩">
 
 ### 두 머신을 나란히
 내 Mac의 Claude와 GPU 서버 컨테이너 안의 Claude를 옆에 나란히. 칸마다 자기 탭 줄이 있습니다: 탭을 다른 칸으로 끌거나 가장자리에 놓아 새 칸을 만들고, ⌘D를 누르거나, 나누기 버튼을 쓰면 됩니다. 최대 여섯 칸, 가름선을 끌어 크기 조절, ⌘=는 클릭한 칸만 확대. 칸마다 **Claude에게 보낼 글** 상자가 따로 있습니다.
 
-<img src="screenshots/split.gif" alt="gpu-box 컨테이너 세션을 이 Mac의 Claude 옆에 열고, 가름선을 끌고, 위아래 배치로 바꾸는 모습">
+<img src="screenshots/ko/split.gif" alt="gpu-box 컨테이너 세션을 이 Mac의 Claude 옆에 열고, 가름선을 끌고, 위아래 배치로 바꾸는 모습">
 
 ### Claude에게 문서처럼 쓰기
 긴 프롬프트를 터미널 한 줄에 넣을 필요가 없습니다. 모든 터미널 아래 **Claude에게 보낼 글** 버튼을 누르면 문단·마크다운·코드 블록을 쓸 수 있는 글상자가 펼쳐지고, ⌘↩로 Claude에게 메시지 하나로 보냅니다. 새 탭은 글상자가 펼쳐진 채로 시작합니다.
 
-<img src="screenshots/compose.gif" alt="Claude Code 터미널 아래 글상자에 목록과 코드 블록이 든 마크다운 메시지를 쓰고 ⌘↩로 보내는 모습: 글이 Claude 입력으로 올라가고 상자가 비워짐">
+<img src="screenshots/ko/compose.gif" alt="Claude Code 터미널 아래 글상자에 목록과 코드 블록이 든 마크다운 메시지를 쓰고 ⌘↩로 보내는 모습: 글이 Claude 입력으로 올라가고 상자가 비워짐">
 
 ### 머신이 뭘 하는지 바로 보기
 툴바에 시각과 이 Mac의 CPU·메모리·디스크가 늘 보이고, 서버 화면에는 부하·메모리·디스크와 GPU마다의 사용률·온도가 나옵니다.
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="screenshots/stats-dark.png">
-  <img src="screenshots/stats.png" alt="툴바 상태 띠: 시각·날짜, 이 Mac의 CPU·메모리">
+  <source media="(prefers-color-scheme: dark)" srcset="screenshots/ko/stats-dark.png">
+  <img src="screenshots/ko/stats.png" alt="툴바 상태 띠: 시각·날짜, 이 Mac의 CPU·메모리">
 </picture>
 
-<img src="screenshots/machine.gif" alt="GPU 서버 화면: 부하·메모리와 GPU 두 개의 사용률·온도가 실시간으로 바뀜">
+<img src="screenshots/ko/machine.gif" alt="GPU 서버 화면: 부하·메모리와 GPU 두 개의 사용률·온도가 실시간으로 바뀜">
 
 ### 클릭한 패널만 확대
 ⌘=와 ⌘-는 마지막에 클릭한 패널 종류에 듭니다. 파일 트리, 터미널, 글상자 각각이고, 모든 탭이 같은 크기가 됩니다.
 
-<img src="screenshots/zoom.gif" alt="⌘=로 파일 트리만 커지고 터미널은 그대로, 이어서 글상자만 커지는 모습">
+<img src="screenshots/ko/zoom.gif" alt="⌘=로 파일 트리만 커지고 터미널은 그대로, 이어서 글상자만 커지는 모습">
 
 ### vim 없이 편집
 파일 트리에서 스크립트나 설정 파일을 더블클릭해 터미널 옆에서 구문 색상과 함께 고치고, ⌘S로 서버에 바로 저장.
 
-<img src="screenshots/files.gif" alt="파일 트리에서 폴더를 펼치고 README.md를 터미널 옆에서 미리 본 뒤 deploy.sh를 구문 색상과 함께 편집하는 모습">
+<img src="screenshots/ko/files.gif" alt="파일 트리에서 폴더를 펼치고 README.md를 터미널 옆에서 미리 본 뒤 deploy.sh를 구문 색상과 함께 편집하는 모습">
 
 ### 서버에서 결과 가져오기
 컨테이너에서 체크포인트나 폴더 전체를 진행률과 함께 내려받고, Finder에서 파일을 떨어뜨려 올리고, 결과는 렌더링된 Markdown으로 읽기.
 
-<img src="screenshots/transfer.gif" alt="컨테이너에서 1.84GB 체크포인트가 진행 막대와 함께 내려오고 데이터셋이 올라간 뒤 RESULTS.md가 터미널 옆에 렌더링되는 모습">
+<img src="screenshots/ko/transfer.gif" alt="컨테이너에서 1.84GB 체크포인트가 진행 막대와 함께 내려오고 데이터셋이 올라간 뒤 RESULTS.md가 터미널 옆에 렌더링되는 모습">
+
+### Claude 상태를 한눈에
+Claude Code 세션마다 **작업 중**, **확인 필요**(권한 허락을 기다림), **완료**가 탭·카드·사이드바에 모델 이름과 함께 보입니다. 끝나거나 나를 부르면 알림이 오고, 칸 머리줄에는 5시간·주간 사용량이 보입니다.
+
+<img src="screenshots/ko/claude.gif" alt="api-server 세션에서 Claude가 일하다 Bash 명령 허락을 물으면 탭이 빨간 확인 필요로 바뀌고, 끝나면 완료로 바뀌는 모습">
+
+### docker 컨테이너까지
+머신마다 그 안의 컨테이너와 컨테이너 안 tmux 세션이 함께 보입니다. 열기, 새 세션 만들기, Claude 훅 설치도 그 자리에서.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="screenshots/ko/containers-dark.png">
+  <img src="screenshots/ko/containers.png" alt="홈: GPU 서버 아래에 컨테이너가 들어가 있고 각각 tmux 세션 카드가 있는 모습">
+</picture>
+
+### 열어 둔 세션을 프리셋으로
+지금 열어 둔 세션을 한 번에 프리셋으로 저장하면 다음엔 클릭 한 번으로(또는 AIminal을 열 때 저절로) 다시 띄웁니다. 프리셋은 iCloud Drive 같은 원하는 폴더에 두어 모든 Mac에서 씁니다.
+
+<img src="screenshots/ko/presets-dark.png" alt="세션을 프리셋으로 저장: 이 Mac·서버·컨테이너의 열린 세션 목록과 체크 상자">
 
 <table>
 <tr>
 <td><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="screenshots/ssh-host-dark.png">
-  <img src="screenshots/ssh-host.png" alt="원격 머신: tmux 세션, 컨테이너, 편집 가능한 ssh 설정">
+  <source media="(prefers-color-scheme: dark)" srcset="screenshots/ko/ssh-host-dark.png">
+  <img src="screenshots/ko/ssh-host.png" alt="원격 머신: tmux 세션, 컨테이너, 편집 가능한 ssh 설정">
 </picture></td>
 <td><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="screenshots/palette-dark.png">
-  <img src="screenshots/palette.png" alt="⌘K 명령 팔레트로 세션·머신·명령 검색">
+  <source media="(prefers-color-scheme: dark)" srcset="screenshots/ko/palette-dark.png">
+  <img src="screenshots/ko/palette.png" alt="⌘K 명령 팔레트로 세션·머신·명령 검색">
 </picture></td>
 </tr>
 <tr>
 <td align="center"><code>~/.ssh/config</code>의 머신들</td>
 <td align="center">⌘K로 어디든 바로 이동</td>
+</tr>
+<tr>
+<td><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="screenshots/ko/hints-dark.png">
+  <img src="screenshots/ko/hints.png" alt="⌘를 누르고 있으면 모든 버튼·탭·세션에 단축키가 보이는 모습">
+</picture></td>
+<td><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="screenshots/ko/menubar-dark.png">
+  <img src="screenshots/ko/menubar.png" alt="메뉴 막대 팝오버: 모든 머신의 세션과 Claude 배지">
+</picture></td>
+</tr>
+<tr>
+<td align="center">⌘를 누르면 단축키가 전부 보임</td>
+<td align="center">메뉴 막대에서도 전부</td>
 </tr>
 </table>
 
