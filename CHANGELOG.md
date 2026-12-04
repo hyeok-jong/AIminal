@@ -1,5 +1,15 @@
 # Changelog
 
+## 0.14.50-beta
+
+### Added
+
+- **Pick several files in the file tree and download them at once.** ⌘-click adds or removes one item and ⇧-click picks a range, like Finder. Right-click one of the picked items for **Download N Items To…** or **Download N Items to Downloads**, which fetches them all in one transfer row with one progress bar. The same menu can insert or copy all their paths and calculate their sizes. A plain click or an arrow key goes back to one item.
+
+### Fixed
+
+- **Long Korean file names failed to upload with "File name too long".** macOS stores Korean names in decomposed form, which can make a long name more than 255 bytes, the limit on Linux servers. Uploads now send names in the composed form, so they fit and look the same as names typed on the server.
+
 ## 0.14.49-beta
 
 ### Added
