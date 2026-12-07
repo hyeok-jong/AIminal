@@ -1,5 +1,15 @@
 # Changelog
 
+## 0.14.51-beta
+
+### Added
+
+- **Expand and Collapse in the file tree.** Two buttons next to the folder name: **Expand** opens every folder you can see one more level (click again to go deeper), **Collapse** closes them all. Also in **View ▾** and the right-click menu of the empty area. Expand reads one level at a time, so a huge folder on a server isn't read all at once.
+
+### Changed
+
+- **Claude usage stays visible in narrow panes.** The pane header now drops the account chip, button labels and the model name before the 5-hour usage. It shrinks to "5h 78%" but no longer disappears, even in the narrowest header.
+
 ## 0.14.50-beta
 
 ### Added
