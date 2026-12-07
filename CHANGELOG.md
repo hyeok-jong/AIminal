@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.14.53-beta
+
+### Added
+
+- **Clear the transfer list.** The download/upload list under the file tree now has a **Clear** button. It removes finished, failed and cancelled transfers; ones still running stay so you can still cancel them.
+
 ## 0.14.52-beta
 
 ### Added
