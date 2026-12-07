@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.14.52-beta
+
+### Added
+
+- **Rename a file as you download it.** **Download To…** (and **Copy To…** on this Mac) now opens a save window, so you can change the name as well as the folder. If the name is taken, it asks before replacing, and the old file goes to the Trash. Downloading several items still asks only for a folder.
+
 ## 0.14.51-beta
 
 ### Added
