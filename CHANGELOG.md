@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.14.58-beta
+
+### Changed
+
+- **One text size for terminals, editors and the file tree.** ⌘= / ⌘- (and **Text size** in Settings) now change all three together. The message box ("Message for Claude") keeps its own size: click in it and press ⌘=. Interface size (⌃⌘= / ⌃⌘-) is unchanged.
+
 ## 0.14.57-beta
 
 ### Fixed
