@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.14.56-beta
+
+### Changed
+
+- **File tree Size link** now also shows on the selected row, so you can reach it with the keyboard (↑↓ to pick a row). Right-click and **View ▾ → Calculate Sizes** still work too.
+- Log entries' expand arrow and the settings − / + buttons have tooltips.
+- More consistent hover, selection and outline colors across the home cards, tabs and buttons.
+- README: what the server needs (tmux; `tar` for file transfers; `nvidia-smi` for GPU stats).
+
 ## 0.14.55-beta
 
 ### Fixed
