@@ -1,5 +1,16 @@
 # Changelog
 
+## 0.14.55-beta
+
+### Fixed
+
+- **Session cards stay inside their column.** A card with a Claude badge, a container chip and a window count no longer grows wider than the grid on narrow layouts. The model name is dropped first (it stays in the tooltip).
+- **Claude hooks on a container row.** The green "Claude hooks on" text is now just a status, with a separate **Remove…** link. Before, clicking the status text started removing the hooks.
+- **Tidier machine page.** The machine icon sits next to the title even when the GPU table is shown, GPU memory and temperature line up in columns and scale with the interface size, and the container buttons wrap their descriptions instead of cutting them off.
+- **Overview window cards.** **Open This Window** has a solid background, so preview text no longer shows through.
+- **No scroll bar under the tab strip** when macOS is set to always show scroll bars.
+- The shortcut overlay lists ⌘K once, and a few labels now use the same wording everywhere (**Edit Machine…**, **Delete Machine…**, **Autostart**).
+
 ## 0.14.54-beta
 
 ### Fixed
