@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.14.54-beta
+
+### Fixed
+
+- **A session no longer shows Done while Claude is still waiting on background work of mixed kinds.** When Claude ended its turn with, say, two background shells and a monitor running, the session was marked Done and a notification was sent. It now stays Working until all of them finish.
+- **Terminal sometimes black on the first screen.** A terminal could stay black right after launch until you switched tabs and came back. The terminal is now redrawn a few more times as it settles in.
+
 ## 0.14.53-beta
 
 ### Added
