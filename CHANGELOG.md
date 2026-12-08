@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.14.57-beta
+
+### Fixed
+
+- **Presets from another Mac open on that Mac.** Loading a Mac mini's presets on a MacBook Air used to turn the mini's own sessions into Air sessions, so autostart tried to open the mini's folders on the Air. Now AIminal asks which of your SSH machines is the mini (it preselects the one that matches in `~/.ssh/config`) and moves those presets, and the containers on it, to that machine. Presets that pointed at the Air over SSH become local. You can still keep them on this Mac.
+
 ## 0.14.56-beta
 
 ### Changed
