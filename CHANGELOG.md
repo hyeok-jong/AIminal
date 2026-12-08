@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.14.59-beta
+
+### Changed
+
+- **Three sizes: terminal, message box, everything else.** ⌘= / ⌘- change what you clicked last: the terminal text, the message box ("Message for Claude"), or the rest of the app. The rest means the sidebar, headers, buttons, editors, previews and the file tree, the same as **Interface size** in Settings (⌃⌘= / ⌃⌘- still work from anywhere). Interface size now moves in smaller steps (about 1pt each), and Settings has **Terminal text size** back.
+
 ## 0.14.58-beta
 
 ### Changed

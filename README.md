@@ -32,7 +32,7 @@
 | ⬇️⬆️ **Download and upload** | Right-click to download a file or folder to any folder you pick (or a folder as one zip); ⌘-click or ⇧-click to pick several and download them at once. Drag from Finder to upload. Calculate file and folder sizes on demand. A progress bar with speed, elapsed time, time left and ETA, and a Cancel button |
 | 🪟 **Panes, each with its own tabs** | ⌘D, the split button, or drag a tab to another pane. Side by side or stacked, up to six panes, drag the dividers to resize. Watch Claude on two servers at once |
 | ⏱ **Clock and machine stats** | Time, date, this Mac's CPU, memory and disk in the toolbar; each server's load, memory, disk and every GPU's utilization and temperature on its machine page |
-| 🔍 **One text size, or the whole app** | ⌘= / ⌘- grow or shrink the text of every terminal, editor and the file tree together, in every tab at once. The message box keeps its own size (⌘= while you're in it). Each panel shows its size (**13pt**). ⌃⌘= / ⌃⌘- make the whole interface bigger or smaller (85–150%) |
+| 🔍 **Three sizes: terminal, message box, everything else** | ⌘= / ⌘- change whichever you clicked: the terminal text, the message box, or the rest of the app (sidebar, headers, editors, file tree), in every tab at once. Each panel shows its size (**13pt**, **100%**). ⌃⌘= / ⌃⌘- always change the rest of the app (85–150%) |
 | 🐳 **Docker containers, first class** | Enter containers for you, find the tmux sessions inside them, open them in a tab, and start new ones inside |
 | 💾 **Save your setup as presets** | One button turns the sessions you have running, on your Mac, servers and containers, into presets with their folder and `claude` filled in. Autostart brings them all back |
 | 🔐 **Server-friendly SSH** | Uses your `~/.ssh/config`, keys or passwords, one shared connection per machine, and reconnects by itself after sleep or a dropped network. Nothing to install on the server beyond tmux (file transfers use `tar`, which every system has; GPU stats appear where `nvidia-smi` is installed) |
@@ -46,7 +46,7 @@ Every tmux session on your Mac, your servers and inside their containers, as liv
 <img src="screenshots/home.gif" alt="Home: every tmux session as a card with a live preview; when Claude finishes, the card shows a bell and a Done chip">
 
 ### Two machines, side by side
-Claude on your Mac and Claude inside a container on the GPU server, next to each other. Every pane has its own tab bar: drag a tab to another pane or to the edge for a new one, press ⌘D, or use the split button. Up to six panes, drag the dividers, and ⌘= changes the text size everywhere. Each pane has its own **Message for Claude** box.
+Claude on your Mac and Claude inside a container on the GPU server, next to each other. Every pane has its own tab bar: drag a tab to another pane or to the edge for a new one, press ⌘D, or use the split button. Up to six panes, drag the dividers, and ⌘= makes every pane's terminal text bigger at once. Each pane has its own **Message for Claude** box.
 
 <img src="screenshots/split.gif" alt="A gpu-box container session opens beside the local Claude session; the divider is dragged, then the layout switches to stacked">
 
@@ -65,10 +65,10 @@ The toolbar keeps the time and this Mac's CPU, memory and disk in view; each ser
 
 <img src="screenshots/machine.gif" alt="A GPU server's page: load, memory and two GPUs whose utilization and temperature update live">
 
-### One text size, and the message box on its own
-⌘= and ⌘- make the terminals, editors and the file tree bigger or smaller together. The message box keeps its own size: click in it and press ⌘=. Every tab gets the same size.
+### Three sizes: terminal, message box, everything else
+⌘= and ⌘- change what you clicked last: the terminal text, the message box, or the rest of the app (sidebar, headers, editors, file tree). Every tab gets the same size.
 
-<img src="screenshots/zoom.gif" alt="Text size changes with ⌘=, and the message box keeps its own size">
+<img src="screenshots/zoom.gif" alt="⌘= grows what you clicked: the file tree, then the message box, each on its own">
 
 ### Edit without vim
 Double-click a script or config in the file tree and edit it next to the terminal, with syntax colors. ⌘S saves straight back to the server.
@@ -153,7 +153,7 @@ AIminal is the app I wanted for that:
 - **Home**: a start screen with a card for every session, live previews, and a summary of what's running
 - **Built-in terminal**: open any tmux session in a real terminal inside AIminal, with a tab for each one that says which machine or container it is on, drawn on the GPU. Plain terminals without tmux work too (⌘T)
 - **Clear close actions**: Close Tab (Detach) keeps the session running, Quit Claude (/exit) ends only Claude, End Session ends it all. A dropped machine shows **Lost connection** with **Reconnect**, not "session ended"
-- **Keyboard first**: hold ⌘ to see every shortcut, ⌘K to jump to any session, machine or command, ⌘1…⌘9 for tabs, ⌥⌘← / ⌥⌘→ between panes, ⌘S saves the editor you're in (⌥⌘S saves all), ⌘F finds in it, ⌘= / ⌘- for one text size in every tab (terminals, editors, the file tree; the message box has its own), ⌃⌘= / ⌃⌘- to scale the whole interface. **Session** and **Machine** menus in the menu bar do everything the right-click menus do
+- **Keyboard first**: hold ⌘ to see every shortcut, ⌘K to jump to any session, machine or command, ⌘1…⌘9 for tabs, ⌥⌘← / ⌥⌘→ between panes, ⌘S saves the editor you're in (⌥⌘S saves all), ⌘F finds in it, ⌘= / ⌘- for the terminal, the message box or the rest of the app, whichever you clicked, in every tab, ⌃⌘= / ⌃⌘- to scale the whole interface. **Session** and **Machine** menus in the menu bar do everything the right-click menus do
 - **Claude Code aware**: see which sessions run Claude (or `happy claude`) and whether it is working or done, even inside a docker container. Get a notification when Claude finishes, waits for your permission (with optional Claude Code hooks, one click per machine) or hits its usage limit (with the reset time), see how much of your 5-hour and weekly limit is used (a bar with the percentage in each pane header), see which model each Claude is using (**Claude · Fable 5.1**) and which account and plan it is signed in with on each machine, and quit it cleanly with **Quit Claude (/exit)**
 - **Machines**: this Mac and your `~/.ssh/config` machines side by side in the sidebar. Connect (key or password) to see and open each machine's tmux sessions, and add or edit machines in the app. AIminal keeps one SSH session per machine, so your server sees a single login. Connection errors come with a hint, and machines reconnect by themselves after sleep or a Wi-Fi drop (**Stop Retrying** when you don't want that)
 - **Docker containers**: keep tmux on the server and work inside a container. A session or preset can name a container, and AIminal runs `docker exec` into it for you (with your folder and startup command). AIminal also finds the tmux sessions running *inside* each container, opens them with `docker exec -it <container> tmux attach`, and starts new ones inside the container from the sidebar, Home or the machine page. Each machine page lists its running containers

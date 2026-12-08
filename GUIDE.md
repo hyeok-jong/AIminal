@@ -149,7 +149,7 @@ Every tab says which machine it's on: 💻 **This Mac**, 🖥 the SSH machine, o
 
 **Snippets** are buttons under the terminal that type text for you. The defaults (`/clear`, `/compact`, `continue`, Esc) appear when Claude runs in the session. Click the slider icon to add your own; `\e` sends Esc and `\n` a new line.
 
-**Zoom** with ⌘= and ⌘-, reset with ⌘0. Terminals (including side-by-side panes), editors and the file tree share one size. The message box keeps its own: click in it first, then press ⌘=. Every tab gets the same size, and new tabs open at it. The size is always shown in the panel's header (for example **13pt** next to the session name, in the message box and the editor, and under the file tree); click it for Bigger, Smaller and Default Size. It is the same setting as **Text size** in Settings. Copy and paste work as usual.
+**Zoom** with ⌘= and ⌘-, reset with ⌘0. There are three sizes, and they act on what you clicked last: the terminal text (including side-by-side panes), the message box, or everything else (sidebar, headers, buttons, editors, previews and the file tree, the same as **Interface size**). Every tab gets the same size, and new tabs open at it. The size is always shown in the panel's header (for example **13pt** next to the session name, in the message box and the editor, and under the file tree); click it for Bigger, Smaller and Default Size. The terminal size is **Terminal text size** in Settings; everything else is **Interface size** (also ⌃⌘= / ⌃⌘- from anywhere). Copy and paste work as usual.
 
 If you detach from inside tmux (Ctrl-b d), the tab shows **Reconnect** instead of disappearing. If an SSH tab ends, it stays open with the last output and the exit code, so you can see why.
 
@@ -359,7 +359,7 @@ Hold **⌘** for half a second to see all shortcuts; the tabs show their numbers
 | ⇧⌘] / ⇧⌘[ | Next / previous tab |
 | ⌘W | Close Tab (Detach) for the current tab |
 | ⌘N / ⌘T / ⇧⌘N | New tmux session / new terminal (no tmux) / new preset |
-| ⌘= / ⌘- / ⌘0 | Text size bigger / smaller / reset (terminals, editors, file tree together; the message box on its own) |
+| ⌘= / ⌘- / ⌘0 | Bigger / smaller / reset: the terminal, the message box or everything else, whichever you clicked last |
 | ⌃⌘= / ⌃⌘- / ⌃⌘0 | Make the whole interface bigger / smaller / default size |
 | ⇧⌘E | Show or hide the file tree |
 | ⇧⌘. | Show or hide hidden files in the file tree |
@@ -388,7 +388,7 @@ Open with ⌘,.
   <img src="screenshots/settings.png" alt="Settings, General tab">
 </picture>
 
-- **General**: language (English, 한국어), **Interface size** (85–150%, also ⌃⌘= / ⌃⌘-), Dock icon and the clock and stats in the toolbar; a **Terminal** group (where clicking a session opens it, text size for terminals, editors and the file tree, opening the message box in new tabs, keeping the keyboard in the message box after sending, **Edit Snippets…**); notifications (with a warning when macOS blocks them); updates; and startup (launch at login, autostart presets).
+- **General**: language (English, 한국어), **Interface size** (85–150%: everything but terminals and the message box, also ⌃⌘= / ⌃⌘-), Dock icon and the clock and stats in the toolbar; a **Terminal** group (where clicking a session opens it, terminal text size, opening the message box in new tabs, keeping the keyboard in the message box after sending, **Edit Snippets…**); notifications (with a warning when macOS blocks them); updates; and startup (launch at login, autostart presets).
 - **External Terminals**: your default external terminal (iTerm2, Terminal, cmux, Ghostty, WezTerm, kitty, Alacritty) and its options. For cmux, set its socket access to `password` in cmux Settings → Automation and enter the same password here.
 - **Advanced**: tmux path and version (or how to install it), **Draw terminals with the GPU (Metal)** (on by default; much less CPU when many sessions update at once, turn it off if a terminal draws incorrectly), the log file, the config file, and **Help**: **Report a Problem…**, the welcome screen and this guide.
 
