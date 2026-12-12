@@ -1,5 +1,21 @@
 # Changelog
 
+## 0.14.61-beta
+
+### Fixed
+
+- **`exit` in the last session on a machine closes its tab too.** 0.14.60 missed the case where tmux stops its server after the last session ends.
+- **Uploading asks before replacing, every time.** AIminal now re-reads the folder right before each upload and matches names regardless of case (`Readme.md` vs `README.md`). If a replace upload is interrupted, the original files stay intact: the upload goes to a hidden folder first and moves into place only when it finishes.
+- **Saving in the editor warns if the file changed outside**, also when it grew past 5 MB or isn't UTF-8.
+- **Cancelling an unsaved-editor prompt during an update** no longer leaves the app stuck in "updating".
+- **Copy To… refuses to copy a folder into itself** (it used to copy until the disk filled).
+- **Claude hook updates reach machines that already have hooks.** An older hook now shows as off, and **Install…** replaces it.
+- **"Needs confirmation" clears** once you approve a long-running command.
+- Search finds sessions that are only in containers. Machine pages keep your dragged session order. Hook install errors stay on screen.
+- Remote sessions no longer show the server's host name as a subtitle. Folder names with a trailing space and session or window names starting with `-` work. Autostart tries a failing SSH login only once. Disconnecting ends waiting file requests right away.
+- ⌘K runs the item you picked even if the list refreshes.
+- Less work per refresh: containers no longer run `nvidia-smi`/`df` for numbers nobody saw, and a hung remote listing times out after 20 seconds.
+
 ## 0.14.60-beta
 
 ### Changed
