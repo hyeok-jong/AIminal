@@ -151,7 +151,7 @@ Every tab says which machine it's on: 💻 **This Mac**, 🖥 the SSH machine, o
 
 **Zoom** with ⌘= and ⌘-, reset with ⌘0. There are three sizes, and they act on what you clicked last: the terminal text (including side-by-side panes), the message box, or everything else (sidebar, headers, buttons, editors, previews and the file tree, the same as **Interface size**). Every tab gets the same size, and new tabs open at it. The size is always shown in the panel's header (for example **13pt** next to the session name, in the message box and the editor, and under the file tree); click it for Bigger, Smaller and Default Size. The terminal size is **Terminal text size** in Settings; everything else is **Interface size** (also ⌃⌘= / ⌃⌘- from anywhere). Copy and paste work as usual.
 
-If you detach from inside tmux (Ctrl-b d), the tab shows **Reconnect** instead of disappearing. If an SSH tab ends, it stays open with the last output and the exit code, so you can see why.
+If you detach from inside tmux (Ctrl-b d), the tab shows **Reconnect** instead of disappearing. If the session itself ends (for example you type `exit` in its last shell), the tab closes right away and the next tab shows. If an SSH tab ends, it stays open with the last output and the exit code, so you can see why.
 
 ## File tree
 

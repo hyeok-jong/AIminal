@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.14.60-beta
+
+### Changed
+
+- **Ending a session closes its tab.** When you type `exit` in a tmux session's last shell (or the session ends some other way), its tab now closes right away and the next tab shows. Before, the tab stayed on a "Session ended" screen. Detaching (Ctrl-b d) still keeps the tab with **Reconnect**.
+
 ## 0.14.59-beta
 
 ### Changed
