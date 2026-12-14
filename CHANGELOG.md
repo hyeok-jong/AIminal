@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.14.63-beta
+
+### Added
+
+- **Images, Jupyter notebooks, CSV tables and SVG open beside the terminal.** Read a training plot or a results table on a server without downloading it.
+
 ## 0.14.62-beta
 
 ### Added
