@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.14.65-beta
+
+### Fixed
+
+- **Clicking inside a PDF, image, Office or web preview selects its pane**, the same as clicking its tab.
+
 ## 0.14.64-beta
 
 ### Added
