@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.14.64-beta
+
+### Added
+
+- **Excel, Word and PowerPoint files open beside the terminal**, read-only (also Numbers, Pages, Keynote), from this Mac, SSH machines and containers.
+
 ## 0.14.63-beta
 
 ### Added
