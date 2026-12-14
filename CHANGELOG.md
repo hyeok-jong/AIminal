@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.14.66-beta
+
+### Fixed
+
+- **⌘1…⌘9 and ⇧⌘]/[ switch to the terminal tab even when a file (PDF, image, text) is in front of it in the same pane.**
+- **PDFs keep their place**: switching to another tab and back returns to the page you were reading, and the PDF takes the keyboard when its tab is picked.
+
 ## 0.14.65-beta
 
 ### Fixed
