@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.14.62-beta
+
+### Added
+
+- **PDFs open beside the terminal.** Double-click a `.pdf` in the file tree to read it in a pane, on this Mac, SSH machines and containers alike.
+
 ## 0.14.61-beta
 
 ### Fixed

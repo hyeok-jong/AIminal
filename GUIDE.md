@@ -186,6 +186,7 @@ Double-click a text file in the file tree and it opens as a tab in the pane besi
 </picture>
 
 - **Markdown** (`.md`) opens as a rendered preview (tables, task lists, code blocks); switch to **Edit** to change it. **HTML** has a preview too. Previews only read the file: they don't run scripts and don't load remote images or other content from the internet. Everything else (`.sh`, `.py`, `.json`, `.yaml`, `.toml`, `Dockerfile`, dotfiles, …) opens straight in the editor.
+- **PDF** opens read-only: scroll, zoom, select and copy text, ⌘F to find. Files up to 200 MB.
 - **⌘S** saves back to where the file lives: this Mac, an SSH machine or a container. An orange dot means unsaved changes.
 - If the file changed since you opened it (another person on the server, or Claude), AIminal asks before overwriting.
 - The editor is made for code: syntax colors for shell, Python, JavaScript/TypeScript, C-family, Go, Rust, Swift, YAML, JSON, HTML, SQL and Dockerfiles; no smart quotes or auto-correct. ⌘F finds.
