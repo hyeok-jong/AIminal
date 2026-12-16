@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.14.67-beta
+
+### Fixed
+
+- **The Claude account chip shows the account that is signed in now.** On a machine or container where Claude Code was signed in again with another account, it could still show the old email. AIminal now asks `claude auth status` first (falls back to the old way on older Claude Code), and no longer shows an account after signing out.
+
 ## 0.14.66-beta
 
 ### Fixed
