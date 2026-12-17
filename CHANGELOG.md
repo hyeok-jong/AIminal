@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.14.68-beta
+
+### Fixed
+
+- **The file tree no longer shows "Cannot connect to the Docker daemon" for a session that only talks to a remote server's docker.** A command like `ssh server docker exec …` running in a session (for example from Claude Code) made AIminal think that window was inside a container on this Mac. Only a `docker exec` run on the machine itself counts now.
+
 ## 0.14.67-beta
 
 ### Fixed
