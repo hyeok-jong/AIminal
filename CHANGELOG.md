@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.14.69-beta
+
+### Changed
+
+- **The usage bar shows when your Claude limits reset, without hovering.** The pane header now reads like "5h 78% (18:50)  Week 25% (Fri 17:00)", in your Mac's time zone and always on the 24-hour clock. In one-line pane headers the weekly limit is shown too when there is room. When a pane gets too narrow, the reset time goes before the buttons do; hover the usage to see it.
+
 ## 0.14.68-beta
 
 ### Fixed
