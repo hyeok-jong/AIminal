@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.14.70-beta
+
+### Added
+
+- **A Files button in the window toolbar.** Show or hide the file tree (⇧⌘E) from a button that is always visible, even when a narrow pane header tucks its buttons into the ⋯ menu.
+
 ## 0.14.69-beta
 
 ### Changed
