@@ -60,7 +60,7 @@ The toolbar keeps the time and this Mac's CPU, memory and disk in view; each ser
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="screenshots/stats-dark.png">
-  <img src="screenshots/stats.png" alt="Toolbar strip: clock and date, CPU and memory of this Mac">
+  <img src="screenshots/stats.png" alt="Toolbar: clock and date, CPU, RAM and disk of this Mac, AIminal's own CPU and RAM, and the Files, Updates, Alerts and Logs buttons">
 </picture>
 
 <img src="screenshots/machine.gif" alt="A GPU server's page: load, memory and two GPUs whose utilization and temperature update live">

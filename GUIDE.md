@@ -91,7 +91,7 @@ Click a heading to collapse it (**Expand All** / **Collapse All** are at the top
 
 ## Clock and machine stats
 
-The left of the toolbar, next to the AIminal name, shows the time (to the second) and date, and this Mac's **CPU**, **MEM** and **DISK** in use (disk = the volume with your home folder; hover for free space). Each remote machine's page shows that machine's **load** per core, memory, disk (where `$HOME` lives) and every **GPU** (utilization and temperature, from `nvidia-smi`), with a bar per GPU for utilization and memory. Chips turn orange at 70% and red at 90%.
+The left of the toolbar, next to the AIminal name, shows the time (to the second) and date, and this Mac's **CPU**, **RAM** and **DISK** in use (disk = the volume with your home folder; hover for free space), then **AIminal**, what AIminal itself uses (CPU and RAM of the app and its helper processes). Click **CPU** or **AIminal** for graphs of the last 10 minutes. Each remote machine's page shows that machine's **load** per core, memory, disk (where `$HOME` lives) and every **GPU** (utilization and temperature, from `nvidia-smi`), with a bar per GPU for utilization and memory. Chips turn orange at 70% and red at 90%.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="screenshots/stats-dark.png">

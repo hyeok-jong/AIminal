@@ -60,7 +60,7 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="screenshots/ko/stats-dark.png">
-  <img src="screenshots/ko/stats.png" alt="툴바 상태 띠: 시각·날짜, 이 Mac의 CPU·메모리">
+  <img src="screenshots/ko/stats.png" alt="툴바: 시각·날짜, 이 Mac의 CPU·RAM·디스크, AIminal 자신의 CPU·RAM, 파일·업데이트·알림·로그 버튼">
 </picture>
 
 <img src="screenshots/ko/machine.gif" alt="GPU 서버 화면: 부하·메모리와 GPU 두 개의 사용률·온도가 실시간으로 바뀜">
