@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.14.75-beta
+
+### Added
+
+- **Several Claude Code accounts on one machine.** If you keep more than one Claude Code account in separate settings folders, the hooks and status line now go into every folder (and **Remove…** takes them out of all of them). Each pane shows the status, usage, account chip and model of the account its own Claude is signed in with, so two accounts no longer mix. Machines with a single account behave exactly as before.
+
 ## 0.14.74-beta
 
 ### Added
