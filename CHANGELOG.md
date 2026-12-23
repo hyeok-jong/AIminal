@@ -1,5 +1,17 @@
 # Changelog
 
+## 0.14.71-beta
+
+### Added
+
+- **Usage graphs for this Mac.** Click CPU or the AIminal chip in the toolbar strip to see the last 10 minutes as a graph, with named axes.
+- **AIminal's own share.** A chip at the end of the strip shows how much CPU and RAM AIminal itself uses.
+
+### Changed
+
+- The strip's MEM chip is now called RAM.
+- Stats are polled every 10 seconds, aligned to the clock, for this Mac and for remote machines.
+
 ## 0.14.70-beta
 
 ### Added
