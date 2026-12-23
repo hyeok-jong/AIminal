@@ -1,5 +1,16 @@
 # Changelog
 
+## 0.14.73-beta
+
+### Added
+
+- **One-click alerts toggle in the sidebar.** A bar at the bottom of the sidebar turns every alert off or on at once (same as the Alerts menu's Turn All Alerts Off / On).
+- **Grid lines on the usage graphs**, so values are easier to read.
+
+### Fixed
+
+- The numbers in the toolbar strip (CPU, RAM, DISK, GPU, AIminal) no longer shift their neighbours sideways as the values change.
+
 ## 0.14.72-beta
 
 ### Added
