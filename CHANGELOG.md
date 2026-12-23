@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.14.74-beta
+
+### Added
+
+- **Every session row shows its alert state.** A small bell at the end of each session row (sidebar and Home cards) shows whether alerts are with sound, without sound or off, so you can tell at a glance which Claude conversation will notify you. Turning all alerts off crosses out the bell on every row.
+
 ## 0.14.73-beta
 
 ### Added
