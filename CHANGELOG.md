@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.14.72-beta
+
+### Added
+
+- **Turn all alerts off or on at once.** The toolbar **Alerts** menu has **Turn All Alerts Off** and **Turn All Alerts On**. They also clear any per-machine, container or session choices, so "on" means everything is on.
+
 ## 0.14.71-beta
 
 ### Added
