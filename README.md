@@ -50,6 +50,14 @@ Claude on your Mac and Claude inside a container on the GPU server, next to each
 
 <img src="screenshots/split.gif" alt="A gpu-box container session opens beside the local Claude session; the divider is dragged, then the layout switches to stacked">
 
+### A tab in its own window
+When side by side gets cramped, **Pop Out** in the tab bar moves the tab you're looking at (a terminal, a file or a PDF) into its own window, ready for a second display. The session keeps running. **Merge Back**, or closing that window, returns the tab to the main window.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="screenshots/popout-dark.png">
+  <img src="screenshots/popout.png" alt="The main window with the api-server Claude session, and in front of it a separate window holding the ml-train session from the GPU server, with a Merge Back button in its tab bar">
+</picture>
+
 ### Write to Claude like a document
 Long prompts don't belong on one terminal line. The **Message for Claude** button under every terminal unfolds a box for paragraphs, Markdown and code blocks; ⌘↩ sends it to Claude as one message. New tabs start with the box open.
 

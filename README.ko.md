@@ -50,6 +50,14 @@
 
 <img src="screenshots/ko/split.gif" alt="gpu-box 컨테이너 세션을 이 Mac의 Claude 옆에 열고, 가름선을 끌고, 위아래 배치로 바꾸는 모습">
 
+### 탭 하나를 별도 창으로
+나란히 보기가 좁으면 탭 줄의 **분리**로 지금 보는 탭(터미널, 파일, PDF)을 별도 창으로 떼어 다른 모니터에 둘 수 있습니다. 세션은 그대로 돕니다. **합치기**를 누르거나 그 창을 닫으면 탭이 메인 창으로 돌아옵니다.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="screenshots/ko/popout-dark.png">
+  <img src="screenshots/ko/popout.png" alt="api-server Claude 세션이 있는 메인 창과, 그 앞에 GPU 서버의 ml-train 세션을 담은 별도 창. 그 창의 탭 줄에 합치기 버튼">
+</picture>
+
 ### Claude에게 문서처럼 쓰기
 긴 프롬프트를 터미널 한 줄에 넣을 필요가 없습니다. 모든 터미널 아래 **Claude에게 보낼 글** 버튼을 누르면 문단·마크다운·코드 블록을 쓸 수 있는 글상자가 펼쳐지고, ⌘↩로 Claude에게 메시지 하나로 보냅니다. 새 탭은 글상자가 펼쳐진 채로 시작합니다.
 
