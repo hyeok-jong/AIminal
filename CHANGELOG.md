@@ -1,5 +1,15 @@
 # Changelog
 
+## 0.14.77-beta
+
+### Added
+
+- **Zoom PDFs and images.** Pinch on the trackpad, or click the pane and press ⌘= / ⌘-; ⌘0 fits the document to the pane again. The same three are under **Zoom** in the pane's header. Images used to stay at fit-to-pane size. A document keeps its zoom while you switch tabs.
+
+### Changed
+
+- In a PDF or image pane, ⌘= / ⌘- / ⌘0 now zoom that document instead of the interface size. ⌃⌘= / ⌃⌘- still change the interface size from anywhere.
+
 ## 0.14.76-beta
 
 ### Added

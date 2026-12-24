@@ -149,7 +149,7 @@ Every tab says which machine it's on: 💻 **This Mac**, 🖥 the SSH machine, o
 
 **Snippets** are buttons under the terminal that type text for you. The defaults (`/clear`, `/compact`, `continue`, Esc) appear when Claude runs in the session. Click the slider icon to add your own; `\e` sends Esc and `\n` a new line.
 
-**Zoom** with ⌘= and ⌘-, reset with ⌘0. There are three sizes, and they act on what you clicked last: the terminal text (including side-by-side panes), the message box, or everything else (sidebar, headers, buttons, editors, previews and the file tree, the same as **Interface size**). Every tab gets the same size, and new tabs open at it. The size is always shown in the panel's header (for example **13pt** next to the session name, in the message box and the editor, and under the file tree); click it for Bigger, Smaller and Default Size. The terminal size is **Terminal text size** in Settings; everything else is **Interface size** (also ⌃⌘= / ⌃⌘- from anywhere). Copy and paste work as usual.
+**Zoom** with ⌘= and ⌘-, reset with ⌘0. There are three sizes, and they act on what you clicked last: the terminal text (including side-by-side panes), the message box, or everything else (sidebar, headers, buttons, editors, previews and the file tree, the same as **Interface size**). Every tab gets the same size, and new tabs open at it. The size is always shown in the panel's header (for example **13pt** next to the session name, in the message box and the editor, and under the file tree); click it for Bigger, Smaller and Default Size. The terminal size is **Terminal text size** in Settings; everything else is **Interface size** (also ⌃⌘= / ⌃⌘- from anywhere). In a PDF or image pane, ⌘= and ⌘- zoom that document instead. Copy and paste work as usual.
 
 If you detach from inside tmux (Ctrl-b d), the tab shows **Reconnect** instead of disappearing. If the session itself ends (for example you type `exit` in its last shell), the tab closes right away and the next tab shows. If an SSH tab ends, it stays open with the last output and the exit code, so you can see why.
 
@@ -186,8 +186,9 @@ Double-click a text file in the file tree and it opens as a tab in the pane besi
 </picture>
 
 - **Markdown** (`.md`) opens as a rendered preview (tables, task lists, code blocks); switch to **Edit** to change it. **HTML** has a preview too. Previews only read the file: they don't run scripts and don't load remote images or other content from the internet. Everything else (`.sh`, `.py`, `.json`, `.yaml`, `.toml`, `Dockerfile`, dotfiles, …) opens straight in the editor.
-- **PDF** opens read-only: scroll, zoom, select and copy text, ⌘F to find. Files up to 200 MB.
+- **PDF** opens read-only: scroll, select and copy text, ⌘F to find. Files up to 200 MB.
 - **Images** fit the pane (GIFs play), with the pixel size in the header.
+- **Zoom a PDF or an image**: pinch on the trackpad, or click the pane and press ⌘= / ⌘-. ⌘0 fits it to the pane again. The same three are under **Zoom** in the pane's header. This zooms only that document, and it keeps its zoom while you switch tabs.
 - **Jupyter notebooks** show cells, outputs, plots and errors, read-only.
 - **Excel, Word, PowerPoint, Numbers, Pages and Keynote** files open read-only, the same preview as Finder's Quick Look.
 - **CSV/TSV** opens as a table (first 5,000 rows); **Edit** shows the raw text. **SVG** has a preview like HTML.
