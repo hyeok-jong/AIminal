@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.14.76-beta
+
+### Added
+
+- **Pop a tab out into its own window.** **Pop Out**, next to the + in each pane's tab bar, moves the terminal, file or PDF you're looking at into a separate window you can put on a second display. The session keeps running. **Merge Back** in that window, or closing it, brings the tabs back into the main window. Also in the tab's right-click menu, the split button and the View menu.
+
 ## 0.14.75-beta
 
 ### Added

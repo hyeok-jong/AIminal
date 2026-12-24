@@ -223,6 +223,7 @@ Watch more than one thing at once. The terminal area splits into **panes, each w
 - The **split button** in the session header does the same from a menu: new terminal beside or below, move this tab to a new pane, open another tab or a session that isn't open yet beside it, switch between **Side by Side** and **Stacked**, **Equal Sizes**, and **Merge All Panes**.
 - Files you open from the file tree become tabs in the pane next to the terminal, so the terminal stays visible.
 - Up to six panes. **Drag the divider** between panes to resize them. A pane disappears when its last tab is closed.
+- **Pop Out** (next to the + in a pane's tab bar) moves the tab you're looking at, a terminal, a file or a PDF, into its own window, so you can put it on a second display. The session keeps running and nothing reconnects. In that window, **Merge Back** (or closing the window) brings its tabs back into the main window, so closing it never ends a session. The same actions are in the tab's right-click menu, the split button and the View menu. Files you open from the file tree while the terminal is popped out open in the main window.
 - Click a pane (or one of its tabs, or press ⌥⌘← / ⌥⌘→) to make it the active one: its tab is outlined, the keyboard goes to its terminal or editor, and the sidebar, the file tree, ⌘W and ⇧⌘M follow it. ⌘↩ sends a message box only while you're typing in that box or its terminal, so it never fires from a file editor. Home, machine and preset pages take the whole area and leave the layout as it is.
 
 ## Starting sessions and presets
