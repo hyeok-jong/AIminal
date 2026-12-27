@@ -1,5 +1,16 @@
 # Changelog
 
+## 0.14.79-beta
+
+### Added
+
+- **Open files follow the file on disk.** When a file you have open changes on disk (you rebuilt a PDF, a script saved a new plot or log, a notebook was saved), the pane reloads the new version by itself and stays where you were: the same PDF page, the same image zoom, the same scroll position and cursor. A text file with unsaved edits is left alone, and you're warned about the change when you save, as before. AIminal waits until the file stops changing, so you never see a half-written file, and keeps the old view if the new one can't be opened.
+- **Page number for PDFs.** The PDF pane's header shows the page you're on, like **3 / 12**.
+
+### Changed
+
+- A Claude session that ended its turn but left a command running in the background (Claude Code's "· 1 shell") now shows **Done · Background** and sends the usual notification. It used to stay **Working** until the command ended, so a session that keeps a watcher running never showed Done. Background agents still count as Working.
+
 ## 0.14.78-beta
 
 ### Added
