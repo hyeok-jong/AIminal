@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.14.78-beta
+
+### Added
+
+- **⌘Q asks before quitting**, so a stray keypress doesn't close every window and tab at once. tmux sessions keep running either way. Quitting from the menu with the mouse, from the Dock, at logout or shutdown, and the restart after an update don't ask.
+
 ## 0.14.77-beta
 
 ### Added

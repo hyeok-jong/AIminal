@@ -365,6 +365,7 @@ Hold **⌘** for half a second to see all shortcuts; the tabs show their numbers
 | ⌘1 … ⌘8, ⌘9 | Go to a tab, counted in the order you see them across panes (⌘9 = last tab) |
 | ⇧⌘] / ⇧⌘[ | Next / previous tab |
 | ⌘W | Close Tab (Detach) for the current tab |
+| ⌘Q | Quit AIminal, after asking once. tmux sessions keep running. Quitting from the menu, the Dock, logout or an update doesn't ask. |
 | ⌘N / ⌘T / ⇧⌘N | New tmux session / new terminal (no tmux) / new preset |
 | ⌘= / ⌘- / ⌘0 | Bigger / smaller / reset: the terminal, the message box or everything else, whichever you clicked last |
 | ⌃⌘= / ⌃⌘- / ⌃⌘0 | Make the whole interface bigger / smaller / default size |
