@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.14.80-beta
+
+### Fixed
+
+- The model next to a Claude badge for a session on a server or in a container could stay on an older conversation's model after you renamed the conversation or switched models with /model. AIminal now always reads the current conversation.
+
 ## 0.14.79-beta
 
 ### Added
