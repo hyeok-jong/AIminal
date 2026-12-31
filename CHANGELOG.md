@@ -1,5 +1,24 @@
 # Changelog
 
+## 0.14.82-beta
+
+### Added
+
+- **CPU, RAM and disk of every machine on Home.** Each connected machine now shows its CPU, RAM and disk use next to its name on Home, so you can compare your servers at a glance.
+- **CPU % for servers.** A server's page shows CPU use next to its load, on Linux and on Mac servers. Mac servers now show RAM too. There is nothing to install on the server.
+
+### Fixed
+
+- A server's numbers could stand still on screen while nothing changed in its tmux sessions. They now update every time new ones arrive.
+- Servers without tmux now show their numbers too.
+- The load chip on a server's page was cut off (6.2/…) on machines with many cores.
+
+## 0.14.81-beta
+
+### Changed
+
+- Maintenance build: the app is now built on a new Mac with a newer Swift compiler. No features changed.
+
 ## 0.14.80-beta
 
 ### Fixed

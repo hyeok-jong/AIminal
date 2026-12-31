@@ -31,7 +31,7 @@
 | ✏️ **Edit files without vim** | Double-click a `.md`, `.html`, `.sh`, `.py`, `.json`, `.yaml`… to open it next to the terminal, with syntax colors. Markdown and HTML preview, PDFs, images, Jupyter notebooks, Excel/Word/PowerPoint files and CSV tables open as previews, pinch or ⌘= / ⌘- zooms a PDF or an image, open files reload when they change on disk, ⌘S saves straight back to the server |
 | ⬇️⬆️ **Download and upload** | Right-click to download a file or folder to any folder you pick (or a folder as one zip); ⌘-click or ⇧-click to pick several and download them at once. Drag from Finder to upload. Calculate file and folder sizes on demand. A progress bar with speed, elapsed time, time left and ETA, and a Cancel button |
 | 🪟 **Panes, each with its own tabs** | ⌘D, the split button, or drag a tab to another pane. Side by side or stacked, up to six panes, drag the dividers to resize. Watch Claude on two servers at once, or pop a tab out into its own window for a second display |
-| ⏱ **Clock and machine stats** | Time, date, this Mac's CPU, memory and disk in the toolbar; each server's load, memory, disk and every GPU's utilization and temperature on its machine page |
+| ⏱ **Clock and machine stats** | Time, date, this Mac's CPU, memory and disk in the toolbar; every connected machine's CPU, memory and disk side by side on Home; each server's load and every GPU's utilization and temperature on its machine page |
 | 🔍 **Three sizes: terminal, message box, everything else** | ⌘= / ⌘- change whichever you clicked: the terminal text, the message box, or the rest of the app (sidebar, headers, editors, file tree), in every tab at once. Each panel shows its size (**13pt**, **100%**). ⌃⌘= / ⌃⌘- always change the rest of the app (85–150%) |
 | 🐳 **Docker containers, first class** | Enter containers for you, find the tmux sessions inside them, open them in a tab, and start new ones inside |
 | 💾 **Save your setup as presets** | One button turns the sessions you have running, on your Mac, servers and containers, into presets with their folder and `claude` filled in. Autostart brings them all back |
@@ -174,7 +174,7 @@ AIminal is the app I wanted for that:
 - **Opens in AIminal by default**, and still one click away in iTerm2, Terminal, cmux, Ghostty, WezTerm, kitty or Alacritty
 - **Presets and autostart**: save a machine, folder and startup command, and bring your sessions up at login. Turn every running session (local, SSH, container) into presets at once. Keep them in iCloud Drive, one file per Mac, and load another Mac's presets with a click (its own sessions open on it over SSH)
 - **Automatic updates**: AIminal checks for new versions and updates itself in one click, with a fast multi-part download and a progress bar. Your tmux sessions keep running
-- **Clock and stats**: time, date, CPU, memory and disk of this Mac in the toolbar; load, memory, disk and GPUs (utilization, temperature) on each server's page
+- **Clock and stats**: time, date, CPU, memory and disk of this Mac in the toolbar; CPU, memory and disk of every connected machine on Home; CPU, load, memory, disk and GPUs (utilization, temperature) on each server's page. Nothing to install on the server
 - **Menu bar and Dock**, English and Korean UI, dark and light, with a fixed green accent that doesn't change with your system accent color, and no motion when Reduce Motion is on
 
 ## Install
@@ -225,7 +225,7 @@ Settings live in `~/.config/aiminal/config.json`. Open the Settings window with 
 
 ## Privacy
 
-AIminal has no telemetry or analytics. On its own it only connects to your SSH machines and to GitHub (to check for updates). On each machine it reads tmux's state, the processes under each pane (and `happy` / `docker exec` command lines), load, memory, GPU and disk usage, the bottom of each pane's screen, the running containers, the account and plan from `~/.claude.json` and the model name from Claude Code's session files, never your conversations or tokens. SSH passwords are never stored. Details: [Files and privacy](GUIDE.md#files-and-privacy).
+AIminal has no telemetry or analytics. On its own it only connects to your SSH machines and to GitHub (to check for updates). On each machine it reads tmux's state, the processes under each pane (and `happy` / `docker exec` command lines), CPU, load, memory, GPU and disk usage, the bottom of each pane's screen, the running containers, the account and plan from `~/.claude.json` and the model name from Claude Code's session files, never your conversations or tokens. SSH passwords are never stored. Details: [Files and privacy](GUIDE.md#files-and-privacy).
 
 ## Feedback
 
